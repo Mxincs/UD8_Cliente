@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Lista de Tareas</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+
+        <h1>Lista de Tareas</h1>
+
+        <!-- Formulario para añadir tareas -->
+        <div id="input-container">
+        <input type="text" id="input-tarea" placeholder="Escribe una tarea..." />
+        <button id="btn-añadir">Añadir Tarea</button>
+        </div>
+
+        <!-- Filtro temporal de sesión -->
+        <div id="filtro-container">
+        <label>
+            <input type="checkbox" id="filtro-pendientes" />
+            Mostrar solo tareas pendientes de hoy
+        </label>
+        </div>
+
+        <!-- Lista de tareas -->
+        <ul id="lista-tareas"></ul>
+
+        <script src="script.js"></script>
+    </body>
+</html>
